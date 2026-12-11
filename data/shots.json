@@ -7,8 +7,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 147,
-    "makes": 147,
+    "attempts": 151,
+    "makes": 151,
     "fg_pct": 1.0
   },
   {
@@ -19,8 +19,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 166,
-    "makes": 166,
+    "attempts": 177,
+    "makes": 177,
     "fg_pct": 1.0
   },
   {
@@ -31,9 +31,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1082,
-    "makes": 596,
-    "fg_pct": 0.551
+    "attempts": 1144,
+    "makes": 633,
+    "fg_pct": 0.553
   },
   {
     "team": "ASV",
@@ -43,9 +43,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 891,
-    "makes": 226,
-    "fg_pct": 0.254
+    "attempts": 933,
+    "makes": 241,
+    "fg_pct": 0.258
   },
   {
     "team": "ASV",
@@ -55,8 +55,8 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 512,
-    "makes": 346,
+    "attempts": 550,
+    "makes": 372,
     "fg_pct": 0.676
   },
   {
@@ -79,8 +79,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 158,
-    "makes": 158,
+    "attempts": 177,
+    "makes": 177,
     "fg_pct": 1.0
   },
   {
@@ -91,8 +91,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 160,
-    "makes": 160,
+    "attempts": 189,
+    "makes": 189,
     "fg_pct": 1.0
   },
   {
@@ -103,9 +103,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1034,
-    "makes": 609,
-    "fg_pct": 0.589
+    "attempts": 1111,
+    "makes": 653,
+    "fg_pct": 0.588
   },
   {
     "team": "BAR",
@@ -115,9 +115,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 933,
-    "makes": 316,
-    "fg_pct": 0.339
+    "attempts": 1051,
+    "makes": 351,
+    "fg_pct": 0.334
   },
   {
     "team": "BAR",
@@ -127,9 +127,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 504,
-    "makes": 336,
-    "fg_pct": 0.667
+    "attempts": 548,
+    "makes": 367,
+    "fg_pct": 0.67
   },
   {
     "team": "BAR",
@@ -139,8 +139,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 19,
-    "makes": 19,
+    "attempts": 20,
+    "makes": 20,
     "fg_pct": 1.0
   },
   {
@@ -151,8 +151,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 158,
-    "makes": 158,
+    "attempts": 165,
+    "makes": 165,
     "fg_pct": 1.0
   },
   {
@@ -163,8 +163,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 165,
-    "makes": 165,
+    "attempts": 176,
+    "makes": 176,
     "fg_pct": 1.0
   },
   {
@@ -175,8 +175,8 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1121,
-    "makes": 696,
+    "attempts": 1179,
+    "makes": 732,
     "fg_pct": 0.621
   },
   {
@@ -187,9 +187,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 926,
-    "makes": 315,
-    "fg_pct": 0.34
+    "attempts": 985,
+    "makes": 328,
+    "fg_pct": 0.333
   },
   {
     "team": "BAS",
@@ -199,9 +199,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 545,
-    "makes": 374,
-    "fg_pct": 0.686
+    "attempts": 575,
+    "makes": 396,
+    "fg_pct": 0.689
   },
   {
     "team": "BAS",
@@ -223,8 +223,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 144,
-    "makes": 144,
+    "attempts": 153,
+    "makes": 153,
     "fg_pct": 1.0
   },
   {
@@ -235,8 +235,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 135,
-    "makes": 135,
+    "attempts": 141,
+    "makes": 141,
     "fg_pct": 1.0
   },
   {
@@ -247,9 +247,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1136,
-    "makes": 751,
-    "fg_pct": 0.661
+    "attempts": 1203,
+    "makes": 792,
+    "fg_pct": 0.658
   },
   {
     "team": "DUB",
@@ -259,9 +259,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 920,
-    "makes": 315,
-    "fg_pct": 0.342
+    "attempts": 982,
+    "makes": 332,
+    "fg_pct": 0.338
   },
   {
     "team": "DUB",
@@ -271,9 +271,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 624,
-    "makes": 429,
-    "fg_pct": 0.688
+    "attempts": 651,
+    "makes": 444,
+    "fg_pct": 0.682
   },
   {
     "team": "DUB",
@@ -295,8 +295,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 146,
-    "makes": 146,
+    "attempts": 161,
+    "makes": 161,
     "fg_pct": 1.0
   },
   {
@@ -307,8 +307,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 171,
-    "makes": 171,
+    "attempts": 190,
+    "makes": 190,
     "fg_pct": 1.0
   },
   {
@@ -319,9 +319,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1114,
-    "makes": 657,
-    "fg_pct": 0.59
+    "attempts": 1259,
+    "makes": 738,
+    "fg_pct": 0.586
   },
   {
     "team": "HTA",
@@ -331,9 +331,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 862,
-    "makes": 324,
-    "fg_pct": 0.376
+    "attempts": 1005,
+    "makes": 367,
+    "fg_pct": 0.365
   },
   {
     "team": "HTA",
@@ -343,12 +343,84 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 551,
-    "makes": 415,
-    "fg_pct": 0.753
+    "attempts": 623,
+    "makes": 464,
+    "fg_pct": 0.745
   },
   {
     "team": "HTA",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 26,
+    "makes": 26,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "IST",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 150,
+    "makes": 150,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "IST",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 178,
+    "makes": 178,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "IST",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1034,
+    "makes": 605,
+    "fg_pct": 0.585
+  },
+  {
+    "team": "IST",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 949,
+    "makes": 289,
+    "fg_pct": 0.305
+  },
+  {
+    "team": "IST",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 532,
+    "makes": 373,
+    "fg_pct": 0.701
+  },
+  {
+    "team": "IST",
     "season": "2025-26",
     "zone": "Top 3",
     "x": 30,
@@ -360,78 +432,6 @@
     "fg_pct": 1.0
   },
   {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 144,
-    "makes": 144,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 171,
-    "makes": 171,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 988,
-    "makes": 583,
-    "fg_pct": 0.59
-  },
-  {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 904,
-    "makes": 277,
-    "fg_pct": 0.306
-  },
-  {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 491,
-    "makes": 344,
-    "fg_pct": 0.701
-  },
-  {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 19,
-    "makes": 19,
-    "fg_pct": 1.0
-  },
-  {
     "team": "MAD",
     "season": "2025-26",
     "zone": "Corner 3 L",
@@ -439,8 +439,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 168,
-    "makes": 168,
+    "attempts": 208,
+    "makes": 208,
     "fg_pct": 1.0
   },
   {
@@ -451,8 +451,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 182,
-    "makes": 182,
+    "attempts": 217,
+    "makes": 217,
     "fg_pct": 1.0
   },
   {
@@ -463,9 +463,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1120,
-    "makes": 705,
-    "fg_pct": 0.629
+    "attempts": 1335,
+    "makes": 830,
+    "fg_pct": 0.622
   },
   {
     "team": "MAD",
@@ -475,9 +475,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 917,
-    "makes": 299,
-    "fg_pct": 0.326
+    "attempts": 1090,
+    "makes": 353,
+    "fg_pct": 0.324
   },
   {
     "team": "MAD",
@@ -487,9 +487,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 544,
-    "makes": 379,
-    "fg_pct": 0.697
+    "attempts": 661,
+    "makes": 455,
+    "fg_pct": 0.688
   },
   {
     "team": "MAD",
@@ -499,8 +499,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 14,
-    "makes": 14,
+    "attempts": 16,
+    "makes": 16,
     "fg_pct": 1.0
   },
   {
@@ -511,8 +511,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 170,
-    "makes": 170,
+    "attempts": 198,
+    "makes": 198,
     "fg_pct": 1.0
   },
   {
@@ -523,8 +523,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 119,
-    "makes": 119,
+    "attempts": 142,
+    "makes": 142,
     "fg_pct": 1.0
   },
   {
@@ -535,9 +535,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1280,
-    "makes": 783,
-    "fg_pct": 0.612
+    "attempts": 1511,
+    "makes": 915,
+    "fg_pct": 0.606
   },
   {
     "team": "MCO",
@@ -547,9 +547,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 719,
-    "makes": 222,
-    "fg_pct": 0.309
+    "attempts": 868,
+    "makes": 269,
+    "fg_pct": 0.31
   },
   {
     "team": "MCO",
@@ -559,9 +559,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 704,
-    "makes": 478,
-    "fg_pct": 0.679
+    "attempts": 812,
+    "makes": 556,
+    "fg_pct": 0.685
   },
   {
     "team": "MCO",
@@ -571,8 +571,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 21,
-    "makes": 21,
+    "attempts": 24,
+    "makes": 24,
     "fg_pct": 1.0
   },
   {
@@ -583,8 +583,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 171,
-    "makes": 171,
+    "attempts": 184,
+    "makes": 184,
     "fg_pct": 1.0
   },
   {
@@ -595,8 +595,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 172,
-    "makes": 172,
+    "attempts": 174,
+    "makes": 174,
     "fg_pct": 1.0
   },
   {
@@ -607,9 +607,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1083,
-    "makes": 685,
-    "fg_pct": 0.633
+    "attempts": 1104,
+    "makes": 690,
+    "fg_pct": 0.625
   },
   {
     "team": "MIL",
@@ -619,20 +619,20 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 938,
+    "attempts": 961,
+    "makes": 329,
+    "fg_pct": 0.342
+  },
+  {
+    "team": "MIL",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 503,
     "makes": 325,
-    "fg_pct": 0.346
-  },
-  {
-    "team": "MIL",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 491,
-    "makes": 317,
     "fg_pct": 0.646
   },
   {
@@ -655,8 +655,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 146,
-    "makes": 146,
+    "attempts": 151,
+    "makes": 151,
     "fg_pct": 1.0
   },
   {
@@ -667,8 +667,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 196,
-    "makes": 196,
+    "attempts": 198,
+    "makes": 198,
     "fg_pct": 1.0
   },
   {
@@ -679,9 +679,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 964,
-    "makes": 546,
-    "fg_pct": 0.566
+    "attempts": 985,
+    "makes": 555,
+    "fg_pct": 0.563
   },
   {
     "team": "MUN",
@@ -691,8 +691,8 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 921,
-    "makes": 284,
+    "attempts": 949,
+    "makes": 292,
     "fg_pct": 0.308
   },
   {
@@ -703,9 +703,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 560,
-    "makes": 361,
-    "fg_pct": 0.645
+    "attempts": 574,
+    "makes": 371,
+    "fg_pct": 0.646
   },
   {
     "team": "MUN",
@@ -727,8 +727,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 161,
-    "makes": 161,
+    "attempts": 190,
+    "makes": 190,
     "fg_pct": 1.0
   },
   {
@@ -739,8 +739,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 172,
-    "makes": 172,
+    "attempts": 207,
+    "makes": 207,
     "fg_pct": 1.0
   },
   {
@@ -751,9 +751,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1215,
-    "makes": 789,
-    "fg_pct": 0.649
+    "attempts": 1375,
+    "makes": 884,
+    "fg_pct": 0.643
   },
   {
     "team": "OLY",
@@ -763,9 +763,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 939,
-    "makes": 333,
-    "fg_pct": 0.355
+    "attempts": 1095,
+    "makes": 386,
+    "fg_pct": 0.353
   },
   {
     "team": "OLY",
@@ -775,84 +775,12 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 518,
-    "makes": 357,
-    "fg_pct": 0.689
+    "attempts": 603,
+    "makes": 419,
+    "fg_pct": 0.695
   },
   {
     "team": "OLY",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 29,
-    "makes": 29,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 180,
-    "makes": 180,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 202,
-    "makes": 202,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 988,
-    "makes": 566,
-    "fg_pct": 0.573
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 925,
-    "makes": 282,
-    "fg_pct": 0.305
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 622,
-    "makes": 409,
-    "fg_pct": 0.658
-  },
-  {
-    "team": "PAM",
     "season": "2025-26",
     "zone": "Top 3",
     "x": 30,
@@ -864,6 +792,78 @@
     "fg_pct": 1.0
   },
   {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 215,
+    "makes": 215,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 252,
+    "makes": 252,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1195,
+    "makes": 671,
+    "fg_pct": 0.562
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1147,
+    "makes": 350,
+    "fg_pct": 0.305
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 770,
+    "makes": 514,
+    "fg_pct": 0.668
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 38,
+    "makes": 38,
+    "fg_pct": 1.0
+  },
+  {
     "team": "PAN",
     "season": "2025-26",
     "zone": "Corner 3 L",
@@ -871,8 +871,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 149,
-    "makes": 149,
+    "attempts": 190,
+    "makes": 190,
     "fg_pct": 1.0
   },
   {
@@ -883,8 +883,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 142,
-    "makes": 142,
+    "attempts": 170,
+    "makes": 170,
     "fg_pct": 1.0
   },
   {
@@ -895,9 +895,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1090,
-    "makes": 666,
-    "fg_pct": 0.611
+    "attempts": 1295,
+    "makes": 782,
+    "fg_pct": 0.604
   },
   {
     "team": "PAN",
@@ -907,9 +907,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 918,
-    "makes": 334,
-    "fg_pct": 0.364
+    "attempts": 1143,
+    "makes": 419,
+    "fg_pct": 0.367
   },
   {
     "team": "PAN",
@@ -919,9 +919,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 574,
-    "makes": 387,
-    "fg_pct": 0.674
+    "attempts": 713,
+    "makes": 469,
+    "fg_pct": 0.658
   },
   {
     "team": "PAN",
@@ -931,8 +931,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 16,
-    "makes": 16,
+    "attempts": 17,
+    "makes": 17,
     "fg_pct": 1.0
   },
   {
@@ -943,8 +943,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 142,
-    "makes": 142,
+    "attempts": 146,
+    "makes": 146,
     "fg_pct": 1.0
   },
   {
@@ -955,8 +955,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 154,
-    "makes": 154,
+    "attempts": 158,
+    "makes": 158,
     "fg_pct": 1.0
   },
   {
@@ -967,9 +967,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 959,
-    "makes": 541,
-    "fg_pct": 0.564
+    "attempts": 1013,
+    "makes": 576,
+    "fg_pct": 0.569
   },
   {
     "team": "PAR",
@@ -979,9 +979,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 951,
-    "makes": 325,
-    "fg_pct": 0.342
+    "attempts": 1010,
+    "makes": 346,
+    "fg_pct": 0.343
   },
   {
     "team": "PAR",
@@ -991,9 +991,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 570,
-    "makes": 373,
-    "fg_pct": 0.654
+    "attempts": 611,
+    "makes": 399,
+    "fg_pct": 0.653
   },
   {
     "team": "PAR",
@@ -1003,8 +1003,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 14,
-    "makes": 14,
+    "attempts": 17,
+    "makes": 17,
     "fg_pct": 1.0
   },
   {
@@ -1015,8 +1015,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 207,
-    "makes": 207,
+    "attempts": 212,
+    "makes": 212,
     "fg_pct": 1.0
   },
   {
@@ -1027,8 +1027,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 229,
-    "makes": 229,
+    "attempts": 235,
+    "makes": 235,
     "fg_pct": 1.0
   },
   {
@@ -1039,9 +1039,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1166,
-    "makes": 651,
-    "fg_pct": 0.558
+    "attempts": 1184,
+    "makes": 660,
+    "fg_pct": 0.557
   },
   {
     "team": "PRS",
@@ -1051,9 +1051,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1037,
-    "makes": 333,
-    "fg_pct": 0.321
+    "attempts": 1068,
+    "makes": 340,
+    "fg_pct": 0.318
   },
   {
     "team": "PRS",
@@ -1063,9 +1063,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 490,
-    "makes": 309,
-    "fg_pct": 0.631
+    "attempts": 508,
+    "makes": 319,
+    "fg_pct": 0.628
   },
   {
     "team": "PRS",
@@ -1087,8 +1087,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 127,
-    "makes": 127,
+    "attempts": 141,
+    "makes": 141,
     "fg_pct": 1.0
   },
   {
@@ -1099,8 +1099,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 175,
-    "makes": 175,
+    "attempts": 193,
+    "makes": 193,
     "fg_pct": 1.0
   },
   {
@@ -1111,8 +1111,8 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1050,
-    "makes": 643,
+    "attempts": 1131,
+    "makes": 692,
     "fg_pct": 0.612
   },
   {
@@ -1123,9 +1123,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 939,
-    "makes": 335,
-    "fg_pct": 0.357
+    "attempts": 1014,
+    "makes": 360,
+    "fg_pct": 0.355
   },
   {
     "team": "RED",
@@ -1135,9 +1135,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 621,
-    "makes": 398,
-    "fg_pct": 0.641
+    "attempts": 671,
+    "makes": 427,
+    "fg_pct": 0.636
   },
   {
     "team": "RED",
@@ -1147,8 +1147,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 17,
-    "makes": 17,
+    "attempts": 18,
+    "makes": 18,
     "fg_pct": 1.0
   },
   {
@@ -1159,8 +1159,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 173,
-    "makes": 173,
+    "attempts": 176,
+    "makes": 176,
     "fg_pct": 1.0
   },
   {
@@ -1171,8 +1171,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 157,
-    "makes": 157,
+    "attempts": 161,
+    "makes": 161,
     "fg_pct": 1.0
   },
   {
@@ -1183,9 +1183,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1198,
-    "makes": 744,
-    "fg_pct": 0.621
+    "attempts": 1235,
+    "makes": 771,
+    "fg_pct": 0.624
   },
   {
     "team": "TEL",
@@ -1195,9 +1195,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 955,
-    "makes": 276,
-    "fg_pct": 0.289
+    "attempts": 981,
+    "makes": 284,
+    "fg_pct": 0.29
   },
   {
     "team": "TEL",
@@ -1207,9 +1207,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 636,
-    "makes": 418,
-    "fg_pct": 0.657
+    "attempts": 649,
+    "makes": 426,
+    "fg_pct": 0.656
   },
   {
     "team": "TEL",
@@ -1231,8 +1231,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 169,
-    "makes": 169,
+    "attempts": 189,
+    "makes": 189,
     "fg_pct": 1.0
   },
   {
@@ -1243,8 +1243,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 163,
-    "makes": 163,
+    "attempts": 188,
+    "makes": 188,
     "fg_pct": 1.0
   },
   {
@@ -1255,9 +1255,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1038,
-    "makes": 632,
-    "fg_pct": 0.609
+    "attempts": 1200,
+    "makes": 725,
+    "fg_pct": 0.604
   },
   {
     "team": "ULK",
@@ -1267,9 +1267,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 935,
-    "makes": 308,
-    "fg_pct": 0.329
+    "attempts": 1084,
+    "makes": 355,
+    "fg_pct": 0.327
   },
   {
     "team": "ULK",
@@ -1279,9 +1279,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 517,
-    "makes": 327,
-    "fg_pct": 0.632
+    "attempts": 610,
+    "makes": 394,
+    "fg_pct": 0.646
   },
   {
     "team": "ULK",
@@ -1291,8 +1291,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 20,
-    "makes": 20,
+    "attempts": 25,
+    "makes": 25,
     "fg_pct": 1.0
   },
   {
@@ -1303,8 +1303,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 182,
-    "makes": 182,
+    "attempts": 190,
+    "makes": 190,
     "fg_pct": 1.0
   },
   {
@@ -1315,8 +1315,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 128,
-    "makes": 128,
+    "attempts": 134,
+    "makes": 134,
     "fg_pct": 1.0
   },
   {
@@ -1327,9 +1327,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1059,
-    "makes": 582,
-    "fg_pct": 0.55
+    "attempts": 1128,
+    "makes": 621,
+    "fg_pct": 0.551
   },
   {
     "team": "VIR",
@@ -1339,9 +1339,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 706,
-    "makes": 237,
-    "fg_pct": 0.336
+    "attempts": 746,
+    "makes": 249,
+    "fg_pct": 0.334
   },
   {
     "team": "VIR",
@@ -1351,8 +1351,8 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 649,
-    "makes": 420,
+    "attempts": 686,
+    "makes": 444,
     "fg_pct": 0.647
   },
   {
@@ -1363,8 +1363,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 18,
-    "makes": 18,
+    "attempts": 19,
+    "makes": 19,
     "fg_pct": 1.0
   },
   {
@@ -1375,8 +1375,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 147,
-    "makes": 147,
+    "attempts": 167,
+    "makes": 167,
     "fg_pct": 1.0
   },
   {
@@ -1387,8 +1387,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 182,
-    "makes": 182,
+    "attempts": 208,
+    "makes": 208,
     "fg_pct": 1.0
   },
   {
@@ -1399,9 +1399,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 963,
-    "makes": 602,
-    "fg_pct": 0.625
+    "attempts": 1142,
+    "makes": 713,
+    "fg_pct": 0.624
   },
   {
     "team": "ZAL",
@@ -1411,9 +1411,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 940,
-    "makes": 331,
-    "fg_pct": 0.352
+    "attempts": 1102,
+    "makes": 379,
+    "fg_pct": 0.344
   },
   {
     "team": "ZAL",
@@ -1423,9 +1423,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 594,
-    "makes": 387,
-    "fg_pct": 0.652
+    "attempts": 680,
+    "makes": 449,
+    "fg_pct": 0.66
   },
   {
     "team": "ZAL",
@@ -1435,8 +1435,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 24,
-    "makes": 24,
+    "attempts": 28,
+    "makes": 28,
     "fg_pct": 1.0
   }
 ]
