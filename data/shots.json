@@ -7,8 +7,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 144,
-    "makes": 144,
+    "attempts": 151,
+    "makes": 151,
     "fg_pct": 1.0
   },
   {
@@ -19,8 +19,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 159,
-    "makes": 159,
+    "attempts": 177,
+    "makes": 177,
     "fg_pct": 1.0
   },
   {
@@ -31,84 +31,12 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1058,
-    "makes": 584,
-    "fg_pct": 0.552
+    "attempts": 1144,
+    "makes": 633,
+    "fg_pct": 0.553
   },
   {
     "team": "ASV",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 851,
-    "makes": 215,
-    "fg_pct": 0.253
-  },
-  {
-    "team": "ASV",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 507,
-    "makes": 342,
-    "fg_pct": 0.675
-  },
-  {
-    "team": "ASV",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 21,
-    "makes": 21,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "BAR",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 158,
-    "makes": 158,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "BAR",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 160,
-    "makes": 160,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "BAR",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 1034,
-    "makes": 609,
-    "fg_pct": 0.589
-  },
-  {
-    "team": "BAR",
     "season": "2025-26",
     "zone": "Mid-range R",
     "x": 58,
@@ -116,8 +44,80 @@
     "w": 24,
     "h": 30,
     "attempts": 933,
-    "makes": 316,
-    "fg_pct": 0.339
+    "makes": 241,
+    "fg_pct": 0.258
+  },
+  {
+    "team": "ASV",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 550,
+    "makes": 372,
+    "fg_pct": 0.676
+  },
+  {
+    "team": "ASV",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 22,
+    "makes": 22,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "BAR",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 177,
+    "makes": 177,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "BAR",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 189,
+    "makes": 189,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "BAR",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1111,
+    "makes": 653,
+    "fg_pct": 0.588
+  },
+  {
+    "team": "BAR",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1051,
+    "makes": 351,
+    "fg_pct": 0.334
   },
   {
     "team": "BAR",
@@ -127,9 +127,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 504,
-    "makes": 336,
-    "fg_pct": 0.667
+    "attempts": 548,
+    "makes": 367,
+    "fg_pct": 0.67
   },
   {
     "team": "BAR",
@@ -139,8 +139,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 19,
-    "makes": 19,
+    "attempts": 20,
+    "makes": 20,
     "fg_pct": 1.0
   },
   {
@@ -148,18 +148,6 @@
     "season": "2025-26",
     "zone": "Corner 3 L",
     "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 158,
-    "makes": 158,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "BAS",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
     "y": 78,
     "w": 14,
     "h": 22,
@@ -170,13 +158,25 @@
   {
     "team": "BAS",
     "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 176,
+    "makes": 176,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "BAS",
+    "season": "2025-26",
     "zone": "Mid-range L",
     "x": 18,
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1121,
-    "makes": 696,
+    "attempts": 1179,
+    "makes": 732,
     "fg_pct": 0.621
   },
   {
@@ -187,9 +187,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 926,
-    "makes": 315,
-    "fg_pct": 0.34
+    "attempts": 985,
+    "makes": 328,
+    "fg_pct": 0.333
   },
   {
     "team": "BAS",
@@ -199,9 +199,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 545,
-    "makes": 374,
-    "fg_pct": 0.686
+    "attempts": 575,
+    "makes": 396,
+    "fg_pct": 0.689
   },
   {
     "team": "BAS",
@@ -223,8 +223,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 139,
-    "makes": 139,
+    "attempts": 153,
+    "makes": 153,
     "fg_pct": 1.0
   },
   {
@@ -235,8 +235,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 131,
-    "makes": 131,
+    "attempts": 141,
+    "makes": 141,
     "fg_pct": 1.0
   },
   {
@@ -247,9 +247,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1114,
-    "makes": 739,
-    "fg_pct": 0.663
+    "attempts": 1203,
+    "makes": 792,
+    "fg_pct": 0.658
   },
   {
     "team": "DUB",
@@ -259,9 +259,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 901,
-    "makes": 310,
-    "fg_pct": 0.344
+    "attempts": 982,
+    "makes": 332,
+    "fg_pct": 0.338
   },
   {
     "team": "DUB",
@@ -271,9 +271,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 603,
-    "makes": 416,
-    "fg_pct": 0.69
+    "attempts": 651,
+    "makes": 444,
+    "fg_pct": 0.682
   },
   {
     "team": "DUB",
@@ -295,8 +295,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 142,
-    "makes": 142,
+    "attempts": 161,
+    "makes": 161,
     "fg_pct": 1.0
   },
   {
@@ -307,8 +307,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 166,
-    "makes": 166,
+    "attempts": 190,
+    "makes": 190,
     "fg_pct": 1.0
   },
   {
@@ -319,9 +319,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1091,
-    "makes": 648,
-    "fg_pct": 0.594
+    "attempts": 1259,
+    "makes": 738,
+    "fg_pct": 0.586
   },
   {
     "team": "HTA",
@@ -331,9 +331,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 839,
-    "makes": 315,
-    "fg_pct": 0.375
+    "attempts": 1005,
+    "makes": 367,
+    "fg_pct": 0.365
   },
   {
     "team": "HTA",
@@ -343,12 +343,84 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 531,
-    "makes": 401,
-    "fg_pct": 0.755
+    "attempts": 623,
+    "makes": 464,
+    "fg_pct": 0.745
   },
   {
     "team": "HTA",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 26,
+    "makes": 26,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "IST",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 150,
+    "makes": 150,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "IST",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 178,
+    "makes": 178,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "IST",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1034,
+    "makes": 605,
+    "fg_pct": 0.585
+  },
+  {
+    "team": "IST",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 949,
+    "makes": 289,
+    "fg_pct": 0.305
+  },
+  {
+    "team": "IST",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 532,
+    "makes": 373,
+    "fg_pct": 0.701
+  },
+  {
+    "team": "IST",
     "season": "2025-26",
     "zone": "Top 3",
     "x": 30,
@@ -360,78 +432,6 @@
     "fg_pct": 1.0
   },
   {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 143,
-    "makes": 143,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 169,
-    "makes": 169,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 945,
-    "makes": 553,
-    "fg_pct": 0.585
-  },
-  {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 878,
-    "makes": 268,
-    "fg_pct": 0.305
-  },
-  {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 477,
-    "makes": 335,
-    "fg_pct": 0.702
-  },
-  {
-    "team": "IST",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 18,
-    "makes": 18,
-    "fg_pct": 1.0
-  },
-  {
     "team": "MAD",
     "season": "2025-26",
     "zone": "Corner 3 L",
@@ -439,8 +439,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 161,
-    "makes": 161,
+    "attempts": 208,
+    "makes": 208,
     "fg_pct": 1.0
   },
   {
@@ -451,8 +451,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 181,
-    "makes": 181,
+    "attempts": 217,
+    "makes": 217,
     "fg_pct": 1.0
   },
   {
@@ -463,468 +463,36 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1101,
-    "makes": 695,
-    "fg_pct": 0.631
+    "attempts": 1335,
+    "makes": 830,
+    "fg_pct": 0.622
   },
   {
     "team": "MAD",
     "season": "2025-26",
     "zone": "Mid-range R",
     "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 895,
-    "makes": 291,
-    "fg_pct": 0.325
-  },
-  {
-    "team": "MAD",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 531,
-    "makes": 369,
-    "fg_pct": 0.695
-  },
-  {
-    "team": "MAD",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 13,
-    "makes": 13,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "MCO",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 166,
-    "makes": 166,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "MCO",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 118,
-    "makes": 118,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "MCO",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 1236,
-    "makes": 755,
-    "fg_pct": 0.611
-  },
-  {
-    "team": "MCO",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 713,
-    "makes": 220,
-    "fg_pct": 0.309
-  },
-  {
-    "team": "MCO",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 683,
-    "makes": 465,
-    "fg_pct": 0.681
-  },
-  {
-    "team": "MCO",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 21,
-    "makes": 21,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "MIL",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 167,
-    "makes": 167,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "MIL",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 167,
-    "makes": 167,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "MIL",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 1060,
-    "makes": 670,
-    "fg_pct": 0.632
-  },
-  {
-    "team": "MIL",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 907,
-    "makes": 315,
-    "fg_pct": 0.347
-  },
-  {
-    "team": "MIL",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 480,
-    "makes": 311,
-    "fg_pct": 0.648
-  },
-  {
-    "team": "MIL",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 32,
-    "makes": 32,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "MUN",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 138,
-    "makes": 138,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "MUN",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 184,
-    "makes": 184,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "MUN",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 917,
-    "makes": 517,
-    "fg_pct": 0.564
-  },
-  {
-    "team": "MUN",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 869,
-    "makes": 266,
-    "fg_pct": 0.306
-  },
-  {
-    "team": "MUN",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 525,
-    "makes": 337,
-    "fg_pct": 0.642
-  },
-  {
-    "team": "MUN",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 16,
-    "makes": 16,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "OLY",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 157,
-    "makes": 157,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "OLY",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 166,
-    "makes": 166,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "OLY",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 1186,
-    "makes": 778,
-    "fg_pct": 0.656
-  },
-  {
-    "team": "OLY",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 908,
-    "makes": 320,
-    "fg_pct": 0.352
-  },
-  {
-    "team": "OLY",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 507,
-    "makes": 348,
-    "fg_pct": 0.686
-  },
-  {
-    "team": "OLY",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 28,
-    "makes": 28,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 180,
-    "makes": 180,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 202,
-    "makes": 202,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 988,
-    "makes": 566,
-    "fg_pct": 0.573
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 925,
-    "makes": 282,
-    "fg_pct": 0.305
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 622,
-    "makes": 409,
-    "fg_pct": 0.658
-  },
-  {
-    "team": "PAM",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 35,
-    "makes": 35,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAN",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 149,
-    "makes": 149,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAN",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 142,
-    "makes": 142,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAN",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
     "y": 55,
     "w": 24,
     "h": 30,
     "attempts": 1090,
-    "makes": 666,
-    "fg_pct": 0.611
+    "makes": 353,
+    "fg_pct": 0.324
   },
   {
-    "team": "PAN",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 918,
-    "makes": 334,
-    "fg_pct": 0.364
-  },
-  {
-    "team": "PAN",
+    "team": "MAD",
     "season": "2025-26",
     "zone": "Paint",
     "x": 50,
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 574,
-    "makes": 387,
-    "fg_pct": 0.674
+    "attempts": 661,
+    "makes": 455,
+    "fg_pct": 0.688
   },
   {
-    "team": "PAN",
+    "team": "MAD",
     "season": "2025-26",
     "zone": "Top 3",
     "x": 30,
@@ -936,79 +504,7 @@
     "fg_pct": 1.0
   },
   {
-    "team": "PAR",
-    "season": "2025-26",
-    "zone": "Corner 3 L",
-    "x": 2,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 140,
-    "makes": 140,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAR",
-    "season": "2025-26",
-    "zone": "Corner 3 R",
-    "x": 84,
-    "y": 78,
-    "w": 14,
-    "h": 22,
-    "attempts": 146,
-    "makes": 146,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PAR",
-    "season": "2025-26",
-    "zone": "Mid-range L",
-    "x": 18,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 930,
-    "makes": 529,
-    "fg_pct": 0.569
-  },
-  {
-    "team": "PAR",
-    "season": "2025-26",
-    "zone": "Mid-range R",
-    "x": 58,
-    "y": 55,
-    "w": 24,
-    "h": 30,
-    "attempts": 927,
-    "makes": 315,
-    "fg_pct": 0.34
-  },
-  {
-    "team": "PAR",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 559,
-    "makes": 368,
-    "fg_pct": 0.658
-  },
-  {
-    "team": "PAR",
-    "season": "2025-26",
-    "zone": "Top 3",
-    "x": 30,
-    "y": 10,
-    "w": 40,
-    "h": 25,
-    "attempts": 14,
-    "makes": 14,
-    "fg_pct": 1.0
-  },
-  {
-    "team": "PRS",
+    "team": "MCO",
     "season": "2025-26",
     "zone": "Corner 3 L",
     "x": 2,
@@ -1020,127 +516,199 @@
     "fg_pct": 1.0
   },
   {
-    "team": "PRS",
+    "team": "MCO",
     "season": "2025-26",
     "zone": "Corner 3 R",
     "x": 84,
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 225,
-    "makes": 225,
+    "attempts": 142,
+    "makes": 142,
     "fg_pct": 1.0
   },
   {
-    "team": "PRS",
+    "team": "MCO",
     "season": "2025-26",
     "zone": "Mid-range L",
     "x": 18,
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1135,
-    "makes": 626,
-    "fg_pct": 0.552
+    "attempts": 1511,
+    "makes": 915,
+    "fg_pct": 0.606
   },
   {
-    "team": "PRS",
+    "team": "MCO",
     "season": "2025-26",
     "zone": "Mid-range R",
     "x": 58,
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1009,
-    "makes": 320,
-    "fg_pct": 0.317
+    "attempts": 868,
+    "makes": 269,
+    "fg_pct": 0.31
   },
   {
-    "team": "PRS",
+    "team": "MCO",
     "season": "2025-26",
     "zone": "Paint",
     "x": 50,
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 472,
-    "makes": 299,
-    "fg_pct": 0.633
+    "attempts": 812,
+    "makes": 556,
+    "fg_pct": 0.685
   },
   {
-    "team": "PRS",
+    "team": "MCO",
     "season": "2025-26",
     "zone": "Top 3",
     "x": 30,
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 14,
-    "makes": 14,
+    "attempts": 24,
+    "makes": 24,
     "fg_pct": 1.0
   },
   {
-    "team": "RED",
+    "team": "MIL",
     "season": "2025-26",
     "zone": "Corner 3 L",
     "x": 2,
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 127,
-    "makes": 127,
+    "attempts": 184,
+    "makes": 184,
     "fg_pct": 1.0
   },
   {
-    "team": "RED",
+    "team": "MIL",
     "season": "2025-26",
     "zone": "Corner 3 R",
     "x": 84,
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 175,
-    "makes": 175,
+    "attempts": 174,
+    "makes": 174,
     "fg_pct": 1.0
   },
   {
-    "team": "RED",
+    "team": "MIL",
     "season": "2025-26",
     "zone": "Mid-range L",
     "x": 18,
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1050,
-    "makes": 643,
-    "fg_pct": 0.612
+    "attempts": 1104,
+    "makes": 690,
+    "fg_pct": 0.625
   },
   {
-    "team": "RED",
+    "team": "MIL",
     "season": "2025-26",
     "zone": "Mid-range R",
     "x": 58,
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 939,
-    "makes": 335,
-    "fg_pct": 0.357
+    "attempts": 961,
+    "makes": 329,
+    "fg_pct": 0.342
   },
   {
-    "team": "RED",
+    "team": "MIL",
     "season": "2025-26",
     "zone": "Paint",
     "x": 50,
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 621,
-    "makes": 398,
-    "fg_pct": 0.641
+    "attempts": 503,
+    "makes": 325,
+    "fg_pct": 0.646
   },
   {
-    "team": "RED",
+    "team": "MIL",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 34,
+    "makes": 34,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "MUN",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 151,
+    "makes": 151,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "MUN",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 198,
+    "makes": 198,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "MUN",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 985,
+    "makes": 555,
+    "fg_pct": 0.563
+  },
+  {
+    "team": "MUN",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 949,
+    "makes": 292,
+    "fg_pct": 0.308
+  },
+  {
+    "team": "MUN",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 574,
+    "makes": 371,
+    "fg_pct": 0.646
+  },
+  {
+    "team": "MUN",
     "season": "2025-26",
     "zone": "Top 3",
     "x": 30,
@@ -1152,6 +720,438 @@
     "fg_pct": 1.0
   },
   {
+    "team": "OLY",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 190,
+    "makes": 190,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "OLY",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 207,
+    "makes": 207,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "OLY",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1375,
+    "makes": 884,
+    "fg_pct": 0.643
+  },
+  {
+    "team": "OLY",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1095,
+    "makes": 386,
+    "fg_pct": 0.353
+  },
+  {
+    "team": "OLY",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 603,
+    "makes": 419,
+    "fg_pct": 0.695
+  },
+  {
+    "team": "OLY",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 35,
+    "makes": 35,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 215,
+    "makes": 215,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 252,
+    "makes": 252,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1195,
+    "makes": 671,
+    "fg_pct": 0.562
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1147,
+    "makes": 350,
+    "fg_pct": 0.305
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 770,
+    "makes": 514,
+    "fg_pct": 0.668
+  },
+  {
+    "team": "PAM",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 38,
+    "makes": 38,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAN",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 190,
+    "makes": 190,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAN",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 170,
+    "makes": 170,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAN",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1295,
+    "makes": 782,
+    "fg_pct": 0.604
+  },
+  {
+    "team": "PAN",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1143,
+    "makes": 419,
+    "fg_pct": 0.367
+  },
+  {
+    "team": "PAN",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 713,
+    "makes": 469,
+    "fg_pct": 0.658
+  },
+  {
+    "team": "PAN",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 17,
+    "makes": 17,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAR",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 146,
+    "makes": 146,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAR",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 158,
+    "makes": 158,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PAR",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1013,
+    "makes": 576,
+    "fg_pct": 0.569
+  },
+  {
+    "team": "PAR",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1010,
+    "makes": 346,
+    "fg_pct": 0.343
+  },
+  {
+    "team": "PAR",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 611,
+    "makes": 399,
+    "fg_pct": 0.653
+  },
+  {
+    "team": "PAR",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 17,
+    "makes": 17,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PRS",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 212,
+    "makes": 212,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PRS",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 235,
+    "makes": 235,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "PRS",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1184,
+    "makes": 660,
+    "fg_pct": 0.557
+  },
+  {
+    "team": "PRS",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1068,
+    "makes": 340,
+    "fg_pct": 0.318
+  },
+  {
+    "team": "PRS",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 508,
+    "makes": 319,
+    "fg_pct": 0.628
+  },
+  {
+    "team": "PRS",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 15,
+    "makes": 15,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "RED",
+    "season": "2025-26",
+    "zone": "Corner 3 L",
+    "x": 2,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 141,
+    "makes": 141,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "RED",
+    "season": "2025-26",
+    "zone": "Corner 3 R",
+    "x": 84,
+    "y": 78,
+    "w": 14,
+    "h": 22,
+    "attempts": 193,
+    "makes": 193,
+    "fg_pct": 1.0
+  },
+  {
+    "team": "RED",
+    "season": "2025-26",
+    "zone": "Mid-range L",
+    "x": 18,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1131,
+    "makes": 692,
+    "fg_pct": 0.612
+  },
+  {
+    "team": "RED",
+    "season": "2025-26",
+    "zone": "Mid-range R",
+    "x": 58,
+    "y": 55,
+    "w": 24,
+    "h": 30,
+    "attempts": 1014,
+    "makes": 360,
+    "fg_pct": 0.355
+  },
+  {
+    "team": "RED",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
+    "attempts": 671,
+    "makes": 427,
+    "fg_pct": 0.636
+  },
+  {
+    "team": "RED",
+    "season": "2025-26",
+    "zone": "Top 3",
+    "x": 30,
+    "y": 10,
+    "w": 40,
+    "h": 25,
+    "attempts": 18,
+    "makes": 18,
+    "fg_pct": 1.0
+  },
+  {
     "team": "TEL",
     "season": "2025-26",
     "zone": "Corner 3 L",
@@ -1159,8 +1159,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 169,
-    "makes": 169,
+    "attempts": 176,
+    "makes": 176,
     "fg_pct": 1.0
   },
   {
@@ -1171,8 +1171,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 153,
-    "makes": 153,
+    "attempts": 161,
+    "makes": 161,
     "fg_pct": 1.0
   },
   {
@@ -1183,9 +1183,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1151,
-    "makes": 722,
-    "fg_pct": 0.627
+    "attempts": 1235,
+    "makes": 771,
+    "fg_pct": 0.624
   },
   {
     "team": "TEL",
@@ -1195,9 +1195,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 928,
-    "makes": 267,
-    "fg_pct": 0.288
+    "attempts": 981,
+    "makes": 284,
+    "fg_pct": 0.29
   },
   {
     "team": "TEL",
@@ -1207,9 +1207,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 624,
-    "makes": 410,
-    "fg_pct": 0.657
+    "attempts": 649,
+    "makes": 426,
+    "fg_pct": 0.656
   },
   {
     "team": "TEL",
@@ -1231,8 +1231,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 165,
-    "makes": 165,
+    "attempts": 189,
+    "makes": 189,
     "fg_pct": 1.0
   },
   {
@@ -1243,8 +1243,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 158,
-    "makes": 158,
+    "attempts": 188,
+    "makes": 188,
     "fg_pct": 1.0
   },
   {
@@ -1255,9 +1255,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1013,
-    "makes": 618,
-    "fg_pct": 0.61
+    "attempts": 1200,
+    "makes": 725,
+    "fg_pct": 0.604
   },
   {
     "team": "ULK",
@@ -1267,9 +1267,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 912,
-    "makes": 304,
-    "fg_pct": 0.333
+    "attempts": 1084,
+    "makes": 355,
+    "fg_pct": 0.327
   },
   {
     "team": "ULK",
@@ -1279,9 +1279,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 503,
-    "makes": 319,
-    "fg_pct": 0.634
+    "attempts": 610,
+    "makes": 394,
+    "fg_pct": 0.646
   },
   {
     "team": "ULK",
@@ -1291,8 +1291,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 20,
-    "makes": 20,
+    "attempts": 25,
+    "makes": 25,
     "fg_pct": 1.0
   },
   {
@@ -1303,8 +1303,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 177,
-    "makes": 177,
+    "attempts": 190,
+    "makes": 190,
     "fg_pct": 1.0
   },
   {
@@ -1315,8 +1315,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 125,
-    "makes": 125,
+    "attempts": 134,
+    "makes": 134,
     "fg_pct": 1.0
   },
   {
@@ -1327,9 +1327,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 1021,
-    "makes": 565,
-    "fg_pct": 0.553
+    "attempts": 1128,
+    "makes": 621,
+    "fg_pct": 0.551
   },
   {
     "team": "VIR",
@@ -1339,21 +1339,21 @@
     "y": 55,
     "w": 24,
     "h": 30,
+    "attempts": 746,
+    "makes": 249,
+    "fg_pct": 0.334
+  },
+  {
+    "team": "VIR",
+    "season": "2025-26",
+    "zone": "Paint",
+    "x": 50,
+    "y": 85,
+    "w": 40,
+    "h": 25,
     "attempts": 686,
-    "makes": 230,
-    "fg_pct": 0.335
-  },
-  {
-    "team": "VIR",
-    "season": "2025-26",
-    "zone": "Paint",
-    "x": 50,
-    "y": 85,
-    "w": 40,
-    "h": 25,
-    "attempts": 633,
-    "makes": 408,
-    "fg_pct": 0.645
+    "makes": 444,
+    "fg_pct": 0.647
   },
   {
     "team": "VIR",
@@ -1363,8 +1363,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 18,
-    "makes": 18,
+    "attempts": 19,
+    "makes": 19,
     "fg_pct": 1.0
   },
   {
@@ -1375,8 +1375,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 144,
-    "makes": 144,
+    "attempts": 167,
+    "makes": 167,
     "fg_pct": 1.0
   },
   {
@@ -1387,8 +1387,8 @@
     "y": 78,
     "w": 14,
     "h": 22,
-    "attempts": 178,
-    "makes": 178,
+    "attempts": 208,
+    "makes": 208,
     "fg_pct": 1.0
   },
   {
@@ -1399,9 +1399,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 943,
-    "makes": 590,
-    "fg_pct": 0.626
+    "attempts": 1142,
+    "makes": 713,
+    "fg_pct": 0.624
   },
   {
     "team": "ZAL",
@@ -1411,9 +1411,9 @@
     "y": 55,
     "w": 24,
     "h": 30,
-    "attempts": 909,
-    "makes": 322,
-    "fg_pct": 0.354
+    "attempts": 1102,
+    "makes": 379,
+    "fg_pct": 0.344
   },
   {
     "team": "ZAL",
@@ -1423,9 +1423,9 @@
     "y": 85,
     "w": 40,
     "h": 25,
-    "attempts": 582,
-    "makes": 381,
-    "fg_pct": 0.655
+    "attempts": 680,
+    "makes": 449,
+    "fg_pct": 0.66
   },
   {
     "team": "ZAL",
@@ -1435,8 +1435,8 @@
     "y": 10,
     "w": 40,
     "h": 25,
-    "attempts": 24,
-    "makes": 24,
+    "attempts": 28,
+    "makes": 28,
     "fg_pct": 1.0
   }
 ]
